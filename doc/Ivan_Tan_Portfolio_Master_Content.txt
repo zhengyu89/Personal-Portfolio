@@ -1,0 +1,1281 @@
+IVAN TAN ZHENG YU
+PERSONAL PORTFOLIO — MASTER CONTENT FILE
+Prepared: 21 October 2026
+Purpose: A consolidated source of content for a personal portfolio website.
+Language: English
+Primary positioning: AI engineering experience, growing specialization in Kubernetes and AI infrastructure.
+
+EDITORIAL NOTE
+This file combines the connected Notion Career Knowledge Base, the LinkedIn profile match, the supplied Credly screenshot, the user's current instructions, and earlier user-provided career/project details. It contains website-ready copy followed by private source and verification notes.
+
+CKA is included as obtained in October 2026 under the user's explicit assumption. This is a portfolio planning scenario; the credential has not been independently verified. The introduction video is a planned recorded asset, and no video file or URL has been supplied. StudyPal copyright work is described as in progress.
+
+======================================================================
+01. IDENTITY AND PROFESSIONAL PROFILE
+======================================================================
+
+Preferred display name: Ivan Tan Zheng Yu
+Other professional name: Zheng Yu Tan
+Chinese name: Tan Zheng Yu
+Location: Johor, Malaysia
+Languages: English, Mandarin Chinese, Bahasa Melayu
+
+Current role:
+AI Infrastructure Automation Intern at YTL AI Cloud
+
+Education:
+Bachelor of Computer Science (Software Engineering) with Honours
+Faculty of Computing, Universiti Teknologi Malaysia (UTM)
+Started: October 2023
+Expected graduation: September 2027, based on the user's later stated timeline.
+Academic recognition: Dean's List / Dean's Award.
+Latest user-reported CGPA: 3.96. An older Notion/resume record lists 3.95; see source notes.
+
+Professional direction:
+AI infrastructure, Kubernetes platforms, LLM serving, infrastructure automation, and reliability engineering.
+
+Areas of interest:
+- Hosting and scaling AI workloads on Kubernetes.
+- LLM inference routing and serving.
+- Platform engineering, MLOps, DevOps, and SRE.
+- Agentic AI, retrieval-augmented generation, and operations automation.
+- Understanding how AI systems work, from model behavior to deployment.
+
+Career availability:
+Expected graduate in 2027; open to opportunities in Singapore.
+Keep the exact start date flexible until the academic completion and graduation dates are finalized.
+
+Public links:
+LinkedIn: https://my.linkedin.com/in/zhengyu-tan
+GitHub: https://github.com/zhengyu89
+StudyPal: https://utmstudypal.com
+Professional email: tanzhengyu@graduate.utm.my
+
+======================================================================
+02. HERO SECTION — FIRST IMPRESSION
+======================================================================
+
+Eyebrow:
+Software Engineering → AI Engineering → AI Infrastructure
+
+Main heading:
+Hi, I'm Ivan.
+I build AI systems and explore the infrastructure that keeps them running.
+
+Professional headline:
+AI Engineer | Kubernetes & AI Infrastructure | Software Engineering Undergraduate
+
+Supporting paragraph:
+I'm Ivan Tan Zheng Yu, a Software Engineering undergraduate at UTM and an AI Infrastructure Automation Intern at YTL AI Cloud. My experience spans AI agents, retrieval systems, research prototypes, and deployment automation. I'm now developing a deeper focus on Kubernetes, LLM serving, and reliable AI platforms.
+
+Short alternative headline:
+From building AI applications to understanding the platforms behind them.
+
+Credential labels:
+- AWS Certified Machine Learning Engineer – Associate
+- Certified Kubernetes Administrator (CKA) — October 2026 [assumed for this draft]
+- UTM Software Engineering Undergraduate
+- AI Infrastructure Automation Intern
+
+Primary action:
+Explore My Projects
+
+Secondary actions:
+Watch My Introduction
+View My Journey
+Connect on LinkedIn
+
+Short personal statement:
+I enjoy building things, understanding why they fail, and documenting what I learn while fixing them.
+
+======================================================================
+03. WHO AM I?
+======================================================================
+
+Website section title:
+The person behind the projects
+
+Main biography:
+I'm Ivan Tan Zheng Yu, a Software Engineering undergraduate at Universiti Teknologi Malaysia. I started with programming fundamentals and full-stack development before moving into AI engineering, where I built retrieval systems, AI agents, and applications that connect language models with real workflows.
+
+Through internships, research, and personal projects, I became increasingly interested in what happens after an AI application is built: how it is deployed, how requests reach it, how workloads scale, and how engineers diagnose failures. That curiosity brought me toward Linux, Kubernetes, networking, and AI infrastructure.
+
+I currently work as an AI Infrastructure Automation Intern at YTL AI Cloud. Alongside my internship, I practice Kubernetes administration and develop a personal inference platform to explore routing, autoscaling, GitOps, and observability.
+
+My longer-term direction is to work on reliable AI platforms, especially systems that host and serve LLM workloads on Kubernetes. I bring an application builder's understanding of AI workflows and a growing infrastructure skill set.
+
+Short biography:
+I'm a UTM Software Engineering undergraduate with hands-on experience in AI agents, RAG, and backend systems. My current focus is Kubernetes and AI infrastructure: learning how to deploy, scale, and operate the AI applications I build.
+
+One-sentence biography:
+A software engineer growing into AI infrastructure, with experience building AI agents and retrieval systems and a current focus on Kubernetes and LLM serving.
+
+What motivates me:
+- Turning practical problems into working software.
+- Understanding systems beyond the application layer.
+- Troubleshooting failures and explaining what caused them.
+- Connecting model behavior, backend services, and infrastructure.
+- Sharing useful lessons from real projects and hands-on labs.
+
+How I work:
+I like to start with the problem, map the system, test assumptions, and document the outcome. I value clear evidence, practical trade-offs, and steady improvement.
+
+======================================================================
+04. MY JOURNEY
+======================================================================
+
+Section title:
+My journey: from software engineering to AI infrastructure
+
+Opening copy:
+My interests changed as I built more systems. Each stage added another layer: programming taught me to solve problems, full-stack work taught me to connect components, AI engineering taught me to build intelligent workflows, and infrastructure taught me to think about how those workflows run reliably.
+
+JOURNEY BY UNIVERSITY YEAR
+
+Year 1 — Foundations
+Focus: Mathematics, programming logic, and C++.
+Story: I started by learning how to break problems into steps and express solutions through code.
+Key skills: Mathematics, C++, algorithmic thinking, debugging.
+
+Year 2 — Building applications
+Focus: Java, web development, and application structure.
+Story: I moved from individual programs toward complete applications, learning how interfaces, backends, and databases work together.
+Key skills: Java, Laravel, Next.js, JavaScript, HTML/CSS, databases, APIs.
+
+Year 3 — Building AI systems
+Focus: AI engineering, retrieval, and agent workflows.
+Story: I explored how language models could retrieve knowledge, use tools, and support real tasks. My work expanded into RAG, multi-agent systems, research, and AI applications.
+Key skills: Python, LangChain, LangGraph, Qdrant, PostgreSQL/pgvector, FastAPI, LLM APIs.
+
+Year 4 — Understanding the platform
+Focus: Linux, Kubernetes, deployment, and reliability.
+Story: I became interested in the infrastructure behind AI applications: networking, scheduling, scaling, troubleshooting, and operating services.
+Key skills: Linux, Docker, Kubernetes, Helm, Kustomize, ArgoCD, networking, observability, LLM serving.
+Current direction: AI infrastructure and Kubernetes-based inference platforms.
+
+EXPERIENCE TIMELINE
+
+October 2023 onward — Universiti Teknologi Malaysia
+Bachelor of Computer Science (Software Engineering) with Honours.
+Developed a foundation in software engineering, AI applications, and research.
+Received academic recognition through the Dean's List.
+
+July–October 2025 — Inistate
+AI Engineering Intern.
+Built retrieval-augmented generation pipelines, knowledge-processing workflows, and agentic automation.
+Worked on PostgreSQL/pgvector retrieval, dynamic context windowing, and token-efficient LLM routing.
+
+October 2025–August 2026 — UTM research: AI Travel Buddy
+Research Assistant, with technical leadership responsibilities in AI/system design.
+Worked on multi-agent orchestration, retrieval, dynamic itinerary generation, and deployment-oriented AI engineering.
+Collaborated in a project context involving Presgo Gateways.
+
+January–August 2026 — UTM research: StudyPal / decision-grounded routing
+Research Assistant / System Designer.
+Worked on adaptive learning, LLM-guided orchestration, experiment design, and evaluation.
+Proposed the StudyPal research concept and led development of its experimental prototype.
+
+2026 — Final-year project research
+Investigated mechanistic interpretability of tool selection in agentic LLMs under LoRA adaptation.
+Connected AI engineering with questions about routing behavior, evaluation, and internal model mechanisms.
+
+3 August 2026–5 February 2027 — YTL AI Cloud
+AI Infrastructure Automation Intern.
+Current internship as of this file's preparation date; February 2027 is the scheduled end date.
+Work includes operations tooling, incident intelligence, dashboards, reporting, deployment, and infrastructure-oriented automation.
+
+August–October 2026 — Kubernetes learning and practice
+Practiced cluster administration, networking, security, storage, backup/restore, troubleshooting, and workload management.
+Explored Cilium, Istio, Gateway API, GitOps, and inference-serving concepts through labs and personal projects.
+
+October 2026 — Personal Inference SRE Kubernetes Platform
+Began developing a portfolio project to demonstrate Kubernetes skills and reliability thinking for AI workloads.
+
+October 2026 — CKA milestone
+Certified Kubernetes Administrator, included as obtained in October 2026 under the user's requested assumption.
+
+2027 — Next step
+Complete the undergraduate programme and pursue opportunities in AI infrastructure, platform engineering, MLOps, DevOps, or SRE.
+
+Personal reflection:
+I didn't choose Kubernetes, Kubernetes chose me. The more I built, the more I wanted to understand how applications stay available, recover from failure, and scale beyond a single machine.
+
+======================================================================
+05. MY T-SHAPED SKILLS
+======================================================================
+
+Section title:
+Broad software and AI foundations. Growing depth in AI infrastructure.
+
+Core explanation:
+My T-shaped profile combines breadth across software engineering and AI applications with a developing specialization in Kubernetes and AI infrastructure. My strongest established evidence is in Python, RAG, and agentic AI. Infrastructure is the direction in which I am deliberately building depth.
+
+Website presentation:
+Use a wide horizontal band for broad capabilities and a central vertical column for the infrastructure specialization. Use evidence labels such as "Applied in projects," "Research," and "Hands-on labs." Avoid invented proficiency percentages.
+
+HORIZONTAL BREADTH — SOFTWARE AND AI ENGINEERING
+
+1. Programming
+Main language: Python.
+Other languages used or studied: C++, Java, JavaScript, Dart, R.
+Web foundations: HTML, CSS.
+Application: AI services, automation, backend integration, research experiments, web/mobile applications.
+
+2. Backend and application development
+Tools: FastAPI, Django, Next.js, Laravel, Flutter, Streamlit.
+Capabilities: REST APIs, service integration, authentication concepts, OAuth-based workflows, application design.
+Evidence: Inistate AI systems, AI Travel Buddy, StudyPal, HearWay, and operations-tool prototypes.
+
+3. AI engineering and agents
+Tools/concepts: RAG, agentic AI, multi-agent orchestration, tool selection, LangChain, LangGraph, Google ADK, Claude/Anthropic SDK, OpenAI APIs, Gemini APIs.
+Capabilities: Retrieval-grounded answers, agent workflows, structured output, tool/API integration, routing, evaluation.
+Evidence: Inistate, StudyPal, AI Travel Buddy, Silicon Sage, and incident-intelligence work.
+
+4. Data and retrieval
+Tools: PostgreSQL, pgvector, Qdrant, MySQL, SQLite.
+Capabilities: Vector search, embedding-based retrieval, knowledge preprocessing, context selection, structured retrieval assets.
+Evidence: Enterprise RAG pipelines and AI travel/operations systems.
+
+5. Machine learning and research
+Tools: PyTorch, TensorFlow, Hugging Face, LoRA/PEFT, sentence-transformers.
+Capabilities: Model adaptation, evaluation design, contrastive examples, interpretability experiments, computer-vision prototyping.
+Evidence: Final-year tool-selection research, StudyPal, UTM Report System.
+
+6. Cloud and software delivery
+Tools: AWS, Docker, Git/GitHub, CI/CD.
+Additional AWS exposure: SageMaker, Lambda, Step Functions, CDK, CloudFormation, CodePipeline.
+Capabilities: Packaging services, cloud deployment, source control, delivery workflows.
+Scope note: Present each AWS service as exposure unless a specific project demonstrates deeper ownership.
+
+7. Testing and technical communication
+Tools/practices: Postman, Selenium, Appium, Playwright, API testing, validation, technical documentation.
+Capabilities: Reproducing failures, reviewing system behavior, explaining trade-offs, documenting incidents and operational procedures.
+
+VERTICAL SPECIALIZATION — KUBERNETES AND AI INFRASTRUCTURE
+
+A. Linux and containers
+- Linux command-line operations and service troubleshooting.
+- Docker images, containers, registries, and deployment.
+- Nginx reverse proxying and TLS configuration.
+- Separating staging and production application environments.
+Evidence: Internship dashboard deployment and personal environments.
+
+B. Kubernetes administration
+- Workloads: Pods, Deployments, scheduling, rollout behavior.
+- Configuration: ConfigMaps, Secrets, environment variables.
+- Storage: PersistentVolumes, PersistentVolumeClaims, StorageClasses.
+- Security: RBAC, ServiceAccounts, security contexts, certificate concepts.
+- Operations: kubeadm upgrade practice, etcd snapshots/restores, static Pods.
+- Troubleshooting: unhealthy workloads, binding failures, DNS, access, configuration.
+Evidence: Hands-on administration labs and CKA practice.
+Credential: CKA — October 2026, assumed for this draft.
+
+C. Networking and traffic management
+- Services, kube-proxy fundamentals, NetworkPolicy.
+- Gateway API: GatewayClass, Gateway, HTTPRoute, ReferenceGrant.
+- Cilium: LB IPAM, BGP concepts, L2 announcements, Egress Gateway, WireGuard encryption, Hubble.
+- Istio: mTLS, PeerAuthentication, AuthorizationPolicy, traffic policies.
+- CoreDNS and cluster DNS troubleshooting.
+Evidence: Personal VM environments and guided labs.
+Do not imply operation of a large production network.
+
+D. GitOps and delivery automation
+- Helm, Kustomize, ArgoCD, GitHub Actions.
+- Declarative resource management and automated reconciliation.
+- Separating platform/storage components where appropriate.
+Evidence: Kubernetes labs and the personal inference platform.
+
+E. Reliability and observability
+- Service availability, latency, error budgets, alerting concepts.
+- Prometheus and Grafana learning.
+- Operational dashboards, ticket analytics, SLA reporting.
+- Incident documentation, troubleshooting, and handover workflows.
+Evidence: Internship operational tooling plus personal reliability experiments.
+Prometheus/Grafana should be presented as growing hands-on skills.
+
+F. LLM serving and inference infrastructure
+- OpenAI-compatible inference APIs.
+- vLLM exploration and simulated serving workloads.
+- Gateway-based routing and InferencePool/EPP concepts.
+- KEDA autoscaling experiments.
+- Request logging, load testing, and inference metrics.
+Evidence: Personal platform/lab work in progress.
+Longer-term interest: LLM traffic optimization and Kubernetes inference platforms.
+
+TRANSFERABLE SKILLS
+
+- System design and architecture discussion.
+- Research planning and evaluation.
+- Technical leadership in student/research projects.
+- Collaboration with application, infrastructure, and network stakeholders.
+- Translating operational needs into software features.
+- Explaining technical work through documentation and public posts.
+
+Compact skills copy:
+Python, RAG, and AI agents are my established foundation. Kubernetes, networking, GitOps, and LLM serving are my growing specialization. Together, they help me understand both the AI application and the platform it depends on.
+
+======================================================================
+06. CENTRAL FEATURE — MY QUICK INTRODUCTION VIDEO
+======================================================================
+
+Placement:
+Position this recorded video in the middle of the website, after the journey and T-shaped skills and before the project showcase.
+
+Section title:
+Meet Ivan in 60 seconds
+
+Supporting copy:
+A quick introduction to who I am, what I've built, and why I'm moving toward AI infrastructure.
+
+Video type:
+A prerecorded introduction of Ivan speaking directly to the camera.
+
+Suggested duration:
+45–60 seconds, with an option to extend slightly for a natural delivery.
+
+Asset placeholders:
+Video source: [ADD_RECORDED_INTRO_VIDEO_FILE_OR_URL]
+Poster image: [ADD_VIDEO_THUMBNAIL]
+Captions: [ADD_CAPTION_FILE]
+Transcript: Use or adapt the script below.
+No recorded video has been supplied yet.
+
+Playback:
+Show a clear play button and standard controls.
+Keep playback user-initiated.
+Provide captions and a readable transcript.
+On mobile, display the video across the available content width.
+
+Suggested on-screen label:
+Ivan Tan Zheng Yu
+AI Engineering → AI Infrastructure
+
+INTRODUCTION SCRIPT
+
+"Hi, I'm Ivan Tan Zheng Yu, a Software Engineering undergraduate at Universiti Teknologi Malaysia.
+
+I started with programming and full-stack development, then moved into AI engineering, building retrieval systems, AI agents, and projects such as StudyPal and AI Travel Buddy.
+
+As I built more applications, I became curious about what keeps them running: deployment, networking, scaling, and troubleshooting. That led me toward Kubernetes and AI infrastructure.
+
+I'm currently an AI Infrastructure Automation Intern at YTL AI Cloud, and I'm also developing a personal inference platform to explore LLM serving and reliability.
+
+My goal is to connect an AI engineer's understanding of applications with the infrastructure skills needed to run them well.
+
+Welcome to my portfolio."
+
+Optional credential sentence:
+"I'm AWS certified and obtained my Certified Kubernetes Administrator certification in October 2026."
+Editorial condition: Use the CKA sentence only within the requested assumption, or after actual attainment is confirmed.
+
+======================================================================
+07. MY PROJECTS
+======================================================================
+
+Section title:
+Projects that shaped my direction
+
+Recommended featured order:
+1. Inference SRE Kubernetes Platform.
+2. StudyPal.
+3. NCP SLA / ACI Dashboard and Reporting.
+4. AI Travel Buddy.
+5. Inistate AI Knowledge and Agent Automation.
+6. Final-Year Tool-Selection Research.
+Additional projects can follow in a compact grid.
+
+Project status labels:
+Use "In development," "Research prototype," "Completed internship work," or "Internal work" as appropriate. A project card should not imply every planned capability is already complete.
+
+PROJECT 01 — INFERENCE SRE KUBERNETES PLATFORM
+
+Type: Personal portfolio project.
+Status: In development.
+Role: Project developer.
+Timeframe: October 2026 onward.
+Theme: Kubernetes, LLM inference, reliability.
+
+Short card copy:
+A personal Kubernetes platform exploring how AI inference workloads are routed, scaled, observed, and recovered.
+
+Problem:
+Building an AI endpoint is only part of the work. The serving platform also needs request routing, deployment management, scaling behavior, and enough visibility to diagnose failures.
+
+My approach:
+Develop a small, understandable inference environment that demonstrates both Kubernetes administration and SRE thinking.
+
+Current scope and experiments:
+- OpenAI-compatible simulated inference backend, with vLLM as a further serving direction.
+- A frontend/request sender for exercising the API.
+- Kubernetes workload and service configuration.
+- Gateway and inference-routing experiments.
+- Helm/Kustomize and ArgoCD-based deployment patterns.
+- GitHub Actions delivery workflow exploration.
+
+Planned or evolving demonstrations:
+- Request logs and routing visualization.
+- KEDA-driven scaling.
+- Alerts and load testing.
+- Availability, latency, time-to-first-token, throughput, and capacity views.
+- Failure scenarios and documented recovery.
+
+Technologies:
+Linux, Docker, Kubernetes, Helm, Kustomize, ArgoCD, GitHub Actions, Gateway API, Cilium/Istio experiments, InferencePool/EPP, KEDA, vLLM exploration.
+
+What this demonstrates:
+Understanding the path from an AI request to an inference workload, and making platform behavior observable and explainable.
+
+Evidence boundary:
+Do not publish mock dashboard numbers as measured production performance. Distinguish completed functionality from planned demonstrations.
+
+Links:
+Repository: [ADD_EXACT_PROJECT_REPOSITORY]
+Demo: [ADD_DEMO_IF_AVAILABLE]
+Architecture: [ADD_PUBLIC_ARCHITECTURE_IMAGE]
+
+PROJECT 02 — STUDYPAL
+
+Title:
+StudyPal — Your AI Mentor for Smarter Study
+
+Type: AI education and research project.
+Status: Working platform under continued development; research prototype in the Notion record.
+Website: https://utmstudypal.com
+Role: Research Assistant / System Designer; research concept and prototype development.
+Theme: Adaptive mastery-based learning.
+
+Short card copy:
+An AI-driven learning platform designed to identify knowledge gaps, guide revision, and help students work toward mastery.
+
+Problem:
+Learners need more than a single answer. They need feedback that identifies gaps, adapts the next learning step, and checks whether understanding has improved.
+
+Core learning flow:
+1. Assess the learner's current understanding.
+2. Identify knowledge gaps.
+3. Provide a personalized learning path.
+4. Offer AI-guided feedback and mentoring.
+5. Track progress.
+6. Generate follow-up assessments to support mastery.
+
+My contribution:
+- Proposed the primary research concept.
+- Developed the technical implementation plan.
+- Planned system architecture, experiments, and evaluation.
+- Led development of the experimental prototype.
+- Architected AI pipelines around learning analytics, adaptive feedback, and knowledge tracking.
+- Contributed to the human–AI interaction interface and adaptive learning framework.
+
+Approach:
+AI tutoring, multi-agent workflows, learning analytics, knowledge tracking, and LLM-guided routing concepts.
+
+Recognition:
+- Silver Award, NALI 2025.
+- Gold Award, i-TIEC 2026.
+- Silver Award, Digitex 2026.
+- Associated NALI 2025 publication.
+
+Copyright/IP status:
+Working on copyright documentation. In progress.
+No completed registration, registration number, or exclusive ownership claim is asserted.
+
+Links:
+Website: https://utmstudypal.com
+Repository: [ADD_PUBLIC_REPOSITORY_IF_APPROPRIATE]
+Case study: [ADD_STUDYPAL_CASE_STUDY]
+Source: [S3]
+
+PROJECT 03 — NCP SLA / ACI DASHBOARD AND REPORTING
+
+Type: Workplace operations tooling.
+Status: Ongoing internship work.
+Role: Developer / AI Infrastructure Automation Intern.
+Organization: YTL AI Cloud.
+Theme: Operational visibility, reporting, deployment, and validation.
+
+Short card copy:
+Operational dashboard and reporting work that turns ticket and service data into clearer monitoring views and usable reports.
+
+Problem:
+Operations teams need consistent views of tickets, service performance, downtime, and reporting periods, with a practical way to review and distribute results.
+
+Contributions:
+- Improved SLA visibility and error-budget presentation.
+- Refined dashboard layouts for video-wall monitoring.
+- Added and refined daily/weekly reporting workflows.
+- Worked on period-based aggregation and report filtering.
+- Implemented multi-sheet Excel export using ExcelJS.
+- Added an interactive workbook preview with sheet navigation.
+- Standardized worksheet formatting, ticket links, filters, and embedded charts.
+- Debugged image identifier conflicts affecting exported chart rendering.
+- Validated preview interactions, CSP behavior, workbook structure, and chart images using Playwright.
+- Packaged the application in Docker and deployed it behind Nginx.
+- Prepared a separate staging image and evaluated staging access approaches.
+- Consulted a network stakeholder and selected a dedicated HTTPS-port approach for staging.
+
+Relevant tools:
+JavaScript/web application development, ExcelJS, Playwright, Docker, Nginx, TLS, reporting workflows.
+
+What this demonstrates:
+End-to-end ownership across feature development, data presentation, export correctness, deployment, and operational handover.
+
+Public portfolio scope:
+Describe the problem and personal contribution at a high level. Use sanitized screenshots or reconstructed examples. Internal addresses, ticket contents, access rules, and private images are not included in this content brief.
+
+Links:
+Public case study: [ADD_SANITIZED_CASE_STUDY]
+Repository/demo: Internal; no public link supplied.
+Source: Earlier user-provided internship work logs.
+
+PROJECT 04 — AI TRAVEL BUDDY
+
+Type: Research and applied AI project.
+Status: Research/engineering work recorded for October 2025–August 2026; subsequent project status not confirmed.
+Role: Research Assistant / Technical Manager / Lead AI Engineer.
+Theme: Multi-agent travel assistance and itinerary generation.
+
+Short card copy:
+A travel assistant combining multi-agent reasoning, retrieval, and contextual information to support dynamic itinerary generation.
+
+Problem:
+Travel planning needs to combine user preferences, destination information, and changing context into a useful itinerary.
+
+My contribution:
+- Conceived the project concept and led AI/system architecture work.
+- Designed the multi-agent framework and orchestration.
+- Worked on retrieval-augmented pipelines and Qdrant infrastructure.
+- Contributed to multimodal features and deployment integration.
+- Coordinated technical implementation with project stakeholders.
+
+Technologies and concepts:
+Python, multi-agent orchestration, RAG, Qdrant, Dockerized AI services, multimodal AI, access-control and guardrail concepts.
+
+Recognition:
+1st Runner-Up, UTM Ideathon 2025.
+
+Additional context:
+Worked in a research/project context involving Presgo Gateways. Earlier materials describe a government-backed/state-level deployment context. This file does not claim that a public statewide production launch has been completed.
+
+What this demonstrates:
+AI architecture, retrieval systems, technical leadership, and moving an AI idea toward a deployable application.
+
+Links:
+Repository: [ADD_PUBLIC_LINK_IF_AVAILABLE]
+Demo: [ADD_PUBLIC_DEMO_IF_AVAILABLE]
+Source: [S4]
+
+PROJECT 05 — INISTATE AI KNOWLEDGE AND AGENT AUTOMATION
+
+Type: Internship project group.
+Status: Completed internship work.
+Timeframe: July–October 2025.
+Role: AI Engineering Intern.
+Theme: Enterprise retrieval and workflow automation.
+
+Short card copy:
+RAG and automation systems that transform unstructured enterprise knowledge into useful retrieval assets and AI-assisted workflows.
+
+Problem:
+Enterprise information is often unstructured, difficult to retrieve, and expensive to process repeatedly.
+
+My contribution:
+- Engineered a pgvector-backed RAG pipeline.
+- Applied dynamic context windowing to domain-specific retrieval.
+- Designed a knowledge-processing/distillation pipeline.
+- Converted more than 100,000 lines of workspace data into retrieval assets.
+- Replaced legacy classification infrastructure with lightweight LLM routing.
+- Built cloud-deployed automation for lead engagement and support workflows.
+
+Technologies:
+Python, PostgreSQL, pgvector, RAG, LLM routing, REST APIs, cloud deployment, agentic automation.
+
+Reported outcomes recorded in Notion:
+- More than 100,000 lines of unstructured data processed.
+- 300% improvement in AI processing speed.
+- Approximately 90% reduction in operational AI cost and compute overhead.
+
+Metric handling:
+These are resume-reported outcomes carried into Notion, not benchmarks reproduced during this task. Use them with their project context; do not reinterpret the speed metric as a new multiplier or mix it with older conflicting cost figures.
+
+What this demonstrates:
+Practical retrieval engineering, cost-aware AI architecture, backend integration, and automation.
+
+Links:
+Public implementation: No link supplied.
+Source: [S5], [S8]
+
+PROJECT 06 — FINAL-YEAR RESEARCH: TOOL SELECTION AND INTERPRETABILITY
+
+Title:
+Mechanistic Interpretability of Tool-Selection in Agentic LLMs under LoRA
+
+Type: Undergraduate research / final-year project.
+Status: Research in progress.
+Role: Undergraduate researcher.
+Theme: Model adaptation, agent routing, and interpretability.
+
+Short card copy:
+Research into how LoRA adaptation changes an LLM's tool-selection behavior and which internal mechanisms are associated with its routing decisions.
+
+Research setting:
+An educational mathematics agent routes requests to:
+- Step_solver
+- Answer_checker
+- Hint_generator
+- Concept_generator
+
+Experimental approach:
+- Llama 3.2-3B Instruct.
+- LoRA applied to q_proj and v_proj.
+- Training and validation datasets for tool routing.
+- Contrastive examples.
+- Activation-patching experiments.
+- A Streamlit evaluation prototype.
+
+Recorded experiment scale:
+- Training examples: 5,469.
+- Validation examples: 497.
+- Earlier contrastive version: approximately 996 rows / 498 pairs.
+- GPU used: RTX 6000 Ada, 48 GB.
+
+Evaluation areas:
+Routing accuracy, misrouting, tool-call probability, logit differences, latency, and activation patching.
+
+What this demonstrates:
+Experiment design, model fine-tuning, evaluation discipline, and curiosity about how agent decisions are represented inside a model.
+
+Evidence boundary:
+Dataset versions changed during the work. Do not treat training loss as a substitute for held-out routing accuracy. No final production-accuracy claim is made here.
+
+Links:
+Paper/report: [ADD_PUBLIC_REPORT_IF_AVAILABLE]
+Repository: [ADD_RESEARCH_REPOSITORY]
+Source: [S6]
+
+PROJECT 07 — TICKET INTELLIGENCE AGENT (TIA)
+
+Type: Internal operations AI project.
+Status: Internship architecture/prototype work; final rollout status not established.
+Role: AI Infrastructure Automation Intern / Agent Developer.
+
+Short card copy:
+An AI-assisted incident-triage concept that enriches operational tickets and retrieves relevant incident history.
+
+Problem:
+Manual ticket triage and repeated searches through past incidents can slow operational response.
+
+Contribution and scope:
+- Designed an architecture connecting ticket events with AI orchestration.
+- Explored structured classification and ticket enrichment.
+- Designed retrieval of relevant resolved incidents.
+- Defined evaluation dimensions for accuracy, critical-ticket recall, retrieval relevance, structured output, and latency.
+
+Public technology summary:
+Python API services, LLM orchestration, ticketing integrations, vector retrieval.
+
+What this demonstrates:
+Operations-oriented AI design and evaluation planning.
+
+Evidence boundary:
+Evaluation thresholds in earlier planning are targets, not proven achieved results.
+Keep implementation diagrams and company data private unless approved for public use.
+
+Source: [S7]
+
+PROJECT 08 — L1 COPILOT
+
+Type: Internal operations copilot.
+Status: Internship design/prototype work; final rollout status not established.
+Role: Agent Developer / AI Infrastructure Automation Intern.
+
+Short card copy:
+A mobile-friendly copilot concept for operations engineers to access ticket workflows and incident knowledge.
+
+Problem:
+Frontline engineers need convenient access to operational information and reliable task workflows.
+
+Contribution:
+- Designed a mobile-friendly application approach.
+- Separated exact ticket/API operations from knowledge retrieval.
+- Explored user-authorized authentication.
+- Combined enterprise knowledge search with historical-incident retrieval.
+
+Public technology summary:
+Web/PWA interface, OAuth, REST APIs, LLM orchestration, vector search.
+
+What this demonstrates:
+Practical agent design, authenticated integrations, and attention to deterministic operational actions.
+
+Source: [S7]
+
+PROJECT 09 — SHIFT HANDOVER AGENT
+
+Type: Internal operations automation.
+Status: Development and data-integration work recorded in October 2026.
+Role: Internship developer.
+
+Short card copy:
+A handover workflow that gathers shift-relevant conversations and supporting context to help engineers prepare operational summaries.
+
+Recorded work:
+- Integrated communication-history retrieval.
+- Retrieved and normalized thread replies.
+- Resolved user identifiers for more readable context.
+- Filtered conversation material to the relevant shift.
+- Tested data-retrieval behavior and performance.
+
+What this demonstrates:
+Workflow automation, API integration, time-window handling, and attention to operational context.
+
+Source: Earlier user-provided work logs.
+Public demo/repository: Not supplied.
+
+PROJECT 10 — UTM REPORT SYSTEM
+
+Type: Computer-vision application.
+Status: Completed project in Notion.
+Role: Developer.
+
+Short card copy:
+A campus-reporting prototype using vehicle-plate OCR and face-image enhancement.
+
+Problem:
+Incident evidence may include vehicle plates and low-quality images that are difficult to review.
+
+Contribution:
+Built a computer-vision pipeline using OCR, MTCNN, and GFPGAN for plate recognition and face detection/restoration.
+
+What this demonstrates:
+Combining multiple AI components into an application workflow.
+
+Evidence boundary:
+Image restoration is an enhancement tool; do not present generated detail as independently verified identity evidence.
+
+Source: [S7]
+
+PROJECT 11 — HEARWAY
+
+Type: Accessibility application.
+Status: Completed project in Notion.
+Role: Developer.
+
+Short card copy:
+A Flutter application exploring AI-assisted voice navigation for visually impaired users.
+
+Approach:
+Combined computer vision with Google text-to-speech in a mobile interface.
+
+Technologies:
+Flutter/Dart, computer vision, Google TTS.
+
+What this demonstrates:
+User-centered application development and integrating AI with accessible interaction.
+
+Evidence boundary:
+Describe it as a prototype/application project; no safety certification or independently validated navigation outcome is claimed.
+
+Source: [S7]
+
+PROJECT 12 — SILICON SAGE
+
+Type: Multi-agent AI application.
+Status: Completed project in Notion.
+Role: Developer.
+
+Short card copy:
+A multi-agent PC-building assistant that generates recommendations around budget and component compatibility.
+
+Approach:
+Used Google ADK and agent-based reasoning for PC-build generation, compatibility checking, and budget-constrained recommendations.
+
+What this demonstrates:
+Multi-agent workflow design and applying domain constraints to recommendations.
+
+Source: [S7]
+
+PROJECT 13 — JEJAK MASA
+
+Type: Award-recognized AI tourism concept.
+Recorded title:
+Jejak Masa: An Agentic AI-Driven Temporal Audio Framework for Immersive Heritage Tourism.
+
+Recognition:
+Gold Award, i-TIEC 2026, Category A1 Science & Technology – Students.
+
+Portfolio treatment:
+Include the award in the achievements section. A standalone project case study needs additional information about Ivan's exact contribution, implementation, and relationship to AI Travel Buddy. Do not invent those details or merge the two projects.
+
+Source: [S9]
+
+ADDITIONAL EARLY WORK
+
+Sentiment analysis of online teaching and learning during COVID-19:
+Earlier user-provided background mentions work involving Facepager, MonkeyLearn, and Adobe XD.
+Use as an early exploration item if relevant; dates, study findings, and precise personal contribution are not established in this file.
+
+======================================================================
+08. MY ACHIEVEMENTS
+======================================================================
+
+Section title:
+Recognition along the way
+
+Website introduction:
+A selection of awards and academic recognition connected to my work in AI, education, and software development.
+
+1. Gold Award — StudyPal
+Event: 3rd International Tinker Innovation and Entrepreneurship Challenge (i-TIEC) 2026.
+Date recorded: April 2026.
+Category: B1 Sciences & Technology – Professional.
+Project: StudyPal: An AI-Driven Multi-Agent Platform for Adaptive Mastery-Based Learning in Higher Education.
+Source: [S9]
+
+2. Gold Award — Jejak Masa
+Event: i-TIEC 2026.
+Date recorded: April 2026.
+Category: A1 Science & Technology – Students.
+Project: Jejak Masa: An Agentic AI-Driven Temporal Audio Framework for Immersive Heritage Tourism.
+Source: [S9]
+
+3. Silver Award — StudyPal
+Event: Digitex 2026.
+Year: 2026.
+Exact award date: Not supplied.
+Source: [S9], earlier user-provided context.
+
+4. Silver Award — StudyPal
+Event: New Academia Learning Innovation (NALI) 2025, UTM.
+Public display date: 2025.
+Project wording: StudyPal: Your AI Mentor for Smarter Study.
+Month differs across older materials; use the year on the website.
+Source: [S9]
+
+5. 1st Runner-Up — AI Travel Buddy
+Event: UTM Ideathon 2025.
+Public display date: 2025.
+Month differs across older materials; use the year on the website.
+Source: [S9]
+
+6. Dean's List / Dean's Award
+Institution: Universiti Teknologi Malaysia.
+Recognition: Academic achievement during the undergraduate programme.
+Notion records Dean's List recognition from 2023 onward.
+Avoid claiming every completed semester unless supported by the final academic record.
+Source: [S9]
+
+ADDITIONAL SELF-REPORTED RECOGNITION
+
+- AI Travel Buddy showcase at Smart City Expo Kuala Lumpur.
+- Special Award connected to UTM cashless transformation / UTMDuitNow.
+
+These two items appear in earlier user-provided context rather than the retrieved Notion credential records. Keep them available in the master file, with exact event titles, dates, and personal contribution to be checked before prominent website use. Do not attribute institution-wide transaction volumes to Ivan without contribution evidence.
+
+Suggested achievement-card format:
+Award name
+Event and year
+Associated project
+One sentence on the project
+Certificate/photo link, if supplied
+
+======================================================================
+09. CERTIFICATIONS AND BADGES
+======================================================================
+
+Section title:
+Credentials supporting the journey
+
+There are nine badges in the supplied Credly screenshot. CKA is added as the tenth item under the user's explicit assumption.
+
+PROFESSIONAL CERTIFICATIONS
+
+1. Certified Kubernetes Administrator (CKA)
+Issuer: CNCF / The Linux Foundation.
+Obtained: October 2026.
+Website draft display: Certified Kubernetes Administrator — Oct 2026.
+Status in this brief: ASSUMED AT THE USER'S REQUEST.
+Credential ID: [ADD_ACTUAL_CREDENTIAL_ID]
+Verification URL: [ADD_ACTUAL_CREDENTIAL_URL]
+Do not invent an ID, exact day, expiry date, or verification link.
+
+2. AWS Certified Machine Learning Engineer – Associate
+Issuer: Amazon Web Services.
+Obtained: 19 May 2025, as recorded in Notion and earlier user context.
+Expiry shown in screenshot: 18 May 2028.
+Website display: AWS Certified Machine Learning Engineer – Associate — May 2025.
+Verification URL: [ADD_EXACT_BADGE_URL]
+Source: [S9], [S10]
+
+CILIUM / ISOVALENT LEARNING BADGES
+
+3. Foundations: Kubernetes Networking & Cilium
+Issuer shown: Isovalent.
+Issued: 25 September 2026.
+Type: Learning/lab badge.
+Source: [S10]
+
+4. Cilium Egress Gateway
+Issuer shown: Isovalent.
+Issued: 28 September 2026.
+Type: Learning/lab badge.
+Source: [S10]
+
+5. Cilium Flow Encryption
+Issuer shown: Isovalent.
+Issued: 29 September 2026.
+Type: Learning/lab badge.
+Source: [S10]
+
+ANTHROPIC PARTNER BADGE
+
+6. Claude Partner Badge – Claude Code
+Issuer shown: Anthropic.
+Awarded: September 2026 in earlier user context; exact issuance day is not visible in the screenshot.
+Expiry shown: 2 March 2027.
+Type: Partner badge.
+Do not relabel this as an Anthropic professional certification.
+Source: [S10], earlier user-provided context.
+
+IBM / COURSERA COURSE BADGES
+
+7. Computer Vision and Image Processing Essentials (V2)
+Provider: IBM.
+Issuer displayed in Credly: Coursera.
+Issued: 18 March 2025.
+Type: Course-completion badge.
+Source: [S10]
+
+8. Deep Learning Essentials with Keras
+Provider: IBM.
+Issuer displayed in Credly: Coursera.
+Issued: 7 March 2025.
+Type: Course-completion badge.
+Source: [S10]
+
+9. Machine Learning with Python
+Provider: IBM.
+Issuer displayed in Credly: Coursera.
+Issued: 30 September 2024.
+Type: Course-completion badge.
+Source: [S10]
+
+10. Python for Data Science and AI
+Provider: IBM.
+Issuer displayed in Credly: Coursera.
+Issued: 3 September 2024.
+Type: Course-completion badge.
+Source: [S10]
+
+ADDITIONAL LEARNING RECORD
+
+Google × Kaggle 5-Day AI Agents Intensive:
+Mentioned in earlier resume/context material. Completion evidence and exact date are not available in the sources read for this task. Keep it as an optional learning item until supported.
+
+Credential presentation notes:
+- Show AWS and the assumed CKA as the primary professional-certification cards.
+- Group Cilium, IBM/Coursera, and Claude badges by their actual type.
+- Add individual verification links when available.
+- The screenshot truncates the Credly profile URL; do not reconstruct it.
+- Do not describe all ten items as ten professional certifications.
+
+======================================================================
+10. MY COPYRIGHT / INTELLECTUAL PROPERTY
+======================================================================
+
+Section title:
+My Copyright & Intellectual Property
+
+Featured work:
+StudyPal
+
+Website:
+https://utmstudypal.com
+
+Status label:
+Working on it — copyright documentation in progress.
+
+Website-ready paragraph:
+StudyPal is an AI-driven learning platform I have contributed to through research concept development, system design, and prototype implementation. The platform is available at utmstudypal.com, and I am working on its copyright documentation.
+
+Short card copy:
+StudyPal
+Adaptive mastery-based learning with AI.
+Copyright documentation: In progress.
+Visit: https://utmstudypal.com
+
+Ownership and attribution:
+Present Ivan's specific contributions accurately and acknowledge the research collaborators. No registration number or completed copyright registration has been supplied. Do not present Ivan as the sole legal rights holder without the relevant documentation.
+
+Associated research collaborators recorded in earlier material:
+Lizawati Mi Yusuf
+Shamini Raja Kumaran
+Mohd Shahizan Othman
+
+Use exact roles and full attribution from the final project/publication record when publishing a detailed case study.
+
+Optional portfolio footer:
+© 2026 Ivan Tan Zheng Yu. All rights reserved.
+
+Footer note:
+The portfolio footer is separate from the status and ownership of StudyPal. It does not establish exclusive ownership of collaborative projects or third-party assets.
+
+======================================================================
+11. RESEARCH, WRITING, AND KNOWLEDGE SHARING
+======================================================================
+
+RESEARCH PUBLICATION
+
+Recorded title:
+AI-Driven Mastery-Based Learning for Higher Education
+(StudyPal: Your AI Mentor for Smarter Study)
+
+Venue:
+NALI 2025, Universiti Teknologi Malaysia.
+
+Recorded authors:
+Othman, M. S.
+Yusuf, L. M.
+Kumaran, S. R.
+Tan, Z. Y.
+Samsudin, R.
+Shah, Z. A.
+
+Year:
+2025.
+
+Contribution recorded in Notion:
+Proposed the adaptive learning framework and developed the human–AI interaction interface for StudyPal.
+
+Website-ready copy:
+Co-authored a NALI 2025 contribution on AI-driven mastery-based learning through StudyPal, with work on the adaptive learning framework and human–AI interaction interface.
+
+Publication link:
+[ADD_OFFICIAL_PUBLICATION_OR_PROCEEDINGS_LINK]
+
+Evidence boundary:
+Do not invent a DOI, page range, journal name, or peer-review status.
+
+KNOWLEDGE SHARING
+
+Newsletter:
+AI Unblocked.
+Platform: LinkedIn.
+Started: September 2025, based on earlier user-provided context.
+Link: [ADD_EXACT_NEWSLETTER_URL]
+
+Topics to feature:
+- Moving from AI engineering toward AI infrastructure.
+- Kubernetes learning and troubleshooting.
+- Cilium networking experiments.
+- Lessons from application incidents.
+- Deployment, observability, and reliability trade-offs.
+- Practical AI-agent and retrieval-system development.
+
+Website-ready paragraph:
+I share what I learn while building and troubleshooting software and infrastructure. My posts focus on practical lessons, including what failed, how I investigated it, and what changed afterward.
+
+Possible writing cards:
+- My Journey to Kubernetes.
+- Same AI, Different Layer.
+- Exploring Cilium Networking.
+- Lessons from a Real Application Incident.
+- Building an Inference Platform with Kubernetes.
+
+These are topic/title candidates based on earlier sharing activity. Add the actual post URLs rather than inventing them.
+
+======================================================================
+12. CONTACT, WEBSITE STRUCTURE, AND CONTENT HANDOFF
+======================================================================
+
+CONTACT SECTION
+
+Heading:
+Let's build and learn.
+
+Body:
+I'm interested in AI infrastructure, Kubernetes platforms, LLM serving, and engineering work that connects intelligent applications with reliable systems. If you're working in these areas, I'd be glad to connect.
+
+Contact links:
+LinkedIn: https://my.linkedin.com/in/zhengyu-tan
+GitHub: https://github.com/zhengyu89
+Email: tanzhengyu@graduate.utm.my
+Featured product: https://utmstudypal.com
+
+Availability line:
+Expected graduate in 2027. Open to opportunities in Singapore.
+
+No phone number is included because prior records contain conflicting numbers and the website does not need one.
+
+RECOMMENDED SINGLE-PAGE ORDER
+
+1. Hero — name, professional direction, key credentials, project link.
+2. Who I Am — concise biography and motivation.
+3. My Journey — university-year progression and experience timeline.
+4. T-Shaped Skills — software/AI breadth and infrastructure depth.
+5. Introduction Video — central prerecorded feature.
+6. Featured Projects — evidence-rich project cards and optional case studies.
+7. Achievements — awards and academic recognition.
+8. Certifications & Badges — distinguish credential types.
+9. Copyright / IP — StudyPal, website link, work-in-progress status.
+10. Research & Writing — publication and selected public posts.
+11. Contact — professional links and availability.
+
+VISUAL CONTENT TO PREPARE
+
+- A current portrait/headshot.
+- Recorded introductory video and thumbnail.
+- Video captions and transcript.
+- Individual badge images and exact verification links.
+- Award certificates or event photographs.
+- StudyPal product screenshots.
+- A public architecture diagram for the inference platform.
+- Sanitized screenshots for workplace project descriptions.
+- Project repository and demo URLs.
+- Downloadable resume, if desired.
+
+CONTENT FIELDS FOR EACH PROJECT
+
+Title:
+One-line description:
+Status:
+Date/timeframe:
+Role:
+Problem:
+My contribution:
+Technical approach:
+Outcome:
+Technologies:
+Repository:
+Live demo:
+Case study:
+Source/evidence:
+Public visibility constraints, where applicable:
+
+SHORT SEARCH-ENGINE / SOCIAL DESCRIPTION
+
+Ivan Tan Zheng Yu is a Software Engineering undergraduate at UTM with experience in AI agents, RAG, and backend systems, now focusing on Kubernetes and AI infrastructure.
+
+======================================================================
+APPENDIX A — SOURCE REGISTER
+PRIVATE EDITORIAL REFERENCE; NOT WEBSITE BODY COPY
+======================================================================
+
+[S1] Notion Career Knowledge Base
+https://app.notion.com/p/3c35b8bdb1fd81ae9db8f854b23a663e
+
+[S2] Notion Career Profile / evidence conventions
+https://app.notion.com/p/3c35b8bdb1fd81638f47dc71daa53670
+
+[S3] StudyPal project
+https://app.notion.com/p/3c35b8bdb1fd81768c4de25aada6fedd
+
+[S4] AI Travel Buddy project
+https://app.notion.com/p/3c35b8bdb1fd81818a99d0cad9535d34
+
+[S5] Inistate AI Knowledge & Agent Automation
+https://app.notion.com/p/3c35b8bdb1fd8172bde6dcb69dddaca9
+
+[S6] Final-Year Tool-Selection Research
+https://app.notion.com/p/3c35b8bdb1fd8107aaf0f14214f3503a
+
+[S7] Notion Projects database
+https://app.notion.com/p/dad787d123ce488d8f143fcdf55ed83c
+All nine project rows were read. They cover HearWay, FYP, Silicon Sage, Inistate, StudyPal, AI Travel Buddy, UTM Report System, L1 Copilot, and TIA.
+
+[S8] Notion Impact Evidence
+https://app.notion.com/p/6554ba27575149b6af05d92472c494f3
+All returned impact rows were read, including their verification flags.
+
+[S9] Notion Credentials & Achievements
+https://app.notion.com/p/367894ae8c714aa2abf37e7b0c98269c
+All nine returned credential/achievement rows were read.
+
+[S10] User-supplied Credly screenshot
+Filename: image(20261021-082118).png
+Nine visible badges were transcribed, including the visible issue/expiry dates.
+The screenshot was inspected directly; it is not a live credential verification.
+
+[S11] LinkedIn profile match
+https://my.linkedin.com/in/zhengyu-tan
+Confirmed by the LinkedIn people-search tool for Zheng Yu Tan at YTL AI Cloud.
+The connector returned the profile URL, not the complete profile body.
+
+[S12] Notion Experiences
+https://app.notion.com/p/cefd4e6d144d4c7daf83b04c471612ec
+
+[S13] Notion Skills & Tech Stack
+https://app.notion.com/p/fdfd815b382e418ab3a1c551c46b7783
+All returned skills were read with the recorded skill levels and production-use flags.
+
+[S14] Current user instruction
+Requests: comprehensive TXT, Who Am I, journey, T-shaped skills, achievements, projects, copyright work/utmstudypal.com, assumed CKA obtained October 2026, and a central recorded introduction video.
+
+[S15] Earlier user-provided context
+Used for recent internship dashboard/reporting work, the personal inference platform, Kubernetes labs, the 2027 graduation direction, public links, early work, and knowledge-sharing activity.
+Facts derived only from earlier context are not equivalent to fresh employer or credential verification.
+
+======================================================================
+APPENDIX B — RECONCILED DETAILS AND OPEN CONTENT FIELDS
+PRIVATE EDITORIAL REFERENCE; NOT WEBSITE BODY COPY
+======================================================================
+
+1. CKA
+Included exactly under the requested assumption: obtained October 2026.
+No claim of independent verification.
+Replace the assumption note with the actual credential evidence when available.
+
+2. Graduation date
+Notion's education row says it ended in August 2026 and is no longer current.
+Later user-provided context describes an ongoing degree with graduation in September 2027.
+This brief uses the later user timeline and keeps the education described as undergraduate.
+Do not silently copy the older August 2026 end date into the website.
+
+3. CGPA
+Notion/resume: 3.95.
+Later user-provided context: 3.96.
+This file records 3.96 as the latest self-reported value. Use the current transcript before publishing a precise academic number. The main biography omits a numeric CGPA so it remains usable.
+
+4. Research-assistant dates
+The Notion experience rows give October 2025–August 2026 for AI Travel Buddy and January–August 2026 for StudyPal/routing.
+Some earlier context says "present." This brief uses the dated Notion experience periods and does not assert current employment in those research roles.
+
+5. Inistate results
+The retrieved Notion record supports the reported 100,000+ lines, 300% speed improvement, and approximately 90% cost/compute reduction.
+Older conversation material contained a different cost-reduction figure.
+This file uses the retrieved Notion record with explicit "reported" wording; retain supporting measurement context for any prominent numerical claim.
+
+6. Award dates
+AI Travel Buddy Ideathon month: May versus June 2025 in older materials.
+StudyPal NALI month: September versus October 2025 in older materials.
+Website copy uses year-only labels for those awards.
+
+7. StudyPal copyright
+User requests "working." This brief interprets that as copyright documentation in progress.
+No registration, filing date, registration ID, or sole legal ownership is claimed.
+The website/domain is user-supplied; live uptime was not tested.
+
+8. Video
+No recording or URL supplied.
+A central video section, asset placeholders, and a ready-to-record script are included.
+
+9. Professional versus learning credentials
+AWS and the assumed CKA are the main professional-certification entries.
+Cilium items are learning/lab badges.
+IBM/Coursera items are course badges.
+Claude Code is a partner badge.
+Do not inflate these into ten equivalent professional certifications.
+
+10. Production versus lab experience
+Docker deployment, AI/RAG services, and application work have workplace/project evidence.
+Advanced Kubernetes networking, GitOps, observability, and inference features are mainly lab/personal-project learning in the supplied record.
+Certification attainment alone does not establish production ownership.
+
+11. Internal workplace projects
+This file uses high-level descriptions without internal IP addresses, firewall allowlists, private registry coordinates, ticket contents, employee contact details, or credentials.
+No external publication or employer approval has been performed by this task.
+
+12. Other requested facts not available
+No exact Credly profile URL, CKA verification URL, introductory video URL, complete project repository list, publication DOI, or completed copyright-registration record was supplied.
+Use the explicit placeholders rather than guessed links.
+
+END OF MASTER CONTENT FILE
+
