@@ -1,6 +1,6 @@
 # Ivan Tan — Personal Portfolio
 
-Static portfolio site built with React, TypeScript, Vite, Tailwind CSS v4, Untitled UI and Magic UI. Hosted on Vercel.
+Static portfolio site built with React, TypeScript, Vite, Tailwind CSS v4, Untitled UI and Magic UI. Hosted on GitHub Pages.
 
 ## Getting started
 
@@ -23,11 +23,19 @@ npm run lint     # run Oxlint
 
 All copy lives in `src/content/`:
 
-- `site.ts` — email, links, YouTube intro video URL, Credly profile URL, profile photo
+- `site.ts` — email, links, YouTube intro video URL, Credly profile URL
 - `profile.ts` — bio, experience, projects, awards
 - `skills.ts` — T-shaped skills
 - `credentials.ts` — certifications and badges (badge images in `public/badges/`, resized to 480px; full-size originals in `doc/badges-original/`)
-- `blog/*.md` — blog posts (Markdown with frontmatter; covers go in `public/blog/`)
+
+## Deploying
+
+Every push to `main` builds the site and publishes it to GitHub Pages (`.github/workflows/deploy.yml`).
+One-time setup: in the repo's **Settings → Pages**, set **Source** to **GitHub Actions**.
+
+The site is served at `https://<user>.github.io/<repo>/`; the workflow passes that subpath to Vite as `BASE_PATH`.
+Reference files in `public/` as `"/badges/x.png"` and render them with `assetUrl()` (`src/utils/asset-url.ts`) so
+they resolve under the subpath.
 
 ## Adding UI components
 

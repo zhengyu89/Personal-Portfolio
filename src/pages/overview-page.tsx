@@ -1,9 +1,9 @@
 import { ArrowDown, ArrowRight, ArrowUpRight, CheckVerified02, MarkerPin01 } from "@untitledui/icons";
 import { Box, BrainCircuit, ShipWheel } from "lucide-react";
+import { useHref } from "react-router";
 import { Button } from "@/components/base/buttons/button";
 import { GitHub } from "@/components/foundations/social-icons";
 import { BlurFade } from "@/components/magicui/blur-fade";
-import { Simple01Vertical } from "@/components/marketing/blog/base-components/blog-cards";
 import { ContactSection } from "@/components/site/contact-section";
 import { CredentialsSocialProof } from "@/components/site/credentials-social-proof";
 import { IntroVideo } from "@/components/site/intro-video";
@@ -15,12 +15,13 @@ import { professionalCertifications } from "@/content/credentials";
 import { about, experience, hero, projects } from "@/content/profile";
 import { site } from "@/content/site";
 import { useDocumentTitle } from "@/hooks/use-document-title";
-import { posts, toArticle } from "@/lib/blog";
+import { assetUrl } from "@/utils/asset-url";
 
 const projectIcons = [ShipWheel, BrainCircuit, Box];
 
 export const OverviewPage = () => {
     useDocumentTitle();
+    const experienceHref = useHref("/profile#experience");
     return (
         <>
             <section className="portfolio-hero relative isolate overflow-hidden">
@@ -152,7 +153,7 @@ export const OverviewPage = () => {
                                 <a
                                     key={project.title}
                                     className="project-card"
-                                    href={project.href || "/profile#experience"}
+                                    href={project.href || experienceHref}
                                     target={project.href ? "_blank" : undefined}
                                     rel={project.href ? "noreferrer" : undefined}
                                 >
@@ -237,7 +238,7 @@ export const OverviewPage = () => {
                         {professionalCertifications.map((cert) => (
                             <div className="certification-card" key={cert.name}>
                                 {cert.image ? (
-                                    <img className="certification-badge" src={cert.image} alt="" width={72} height={72} />
+                                    <img className="certification-badge" src={assetUrl(cert.image)} alt="" width={72} height={72} />
                                 ) : (
                                     <div className="certification-mark">
                                         <CheckVerified02 className="size-7" />
@@ -258,22 +259,7 @@ export const OverviewPage = () => {
                 <CredentialsSocialProof title="More from my learning journey" />
             </section>
 
-            <section className="portfolio-section writing-section">
-                <div className="page-shell">
-                    <div className="section-topline">
-                        <SectionHeading eyebrow="06 / Field notes" title="Build. Break. Understand. Share." />
-                        <Button color="link-gray" href="/blog" iconTrailing={ArrowUpRight}>
-                            Visit the blog
-                        </Button>
-                    </div>
-                    <div className="writing-grid">
-                        {posts.slice(0, 2).map((post) => (
-                            <Simple01Vertical key={post.slug} article={toArticle(post)} />
-                        ))}
-                    </div>
-                </div>
-            </section>
-            <ContactSection eyebrow="07 / Get in touch" />
+            <ContactSection eyebrow="06 / Get in touch" />
         </>
     );
 };

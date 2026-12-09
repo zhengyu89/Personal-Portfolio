@@ -33,11 +33,6 @@ export const SiteFooter = () => (
                                 Full profile
                             </Link>
                         </li>
-                        <li>
-                            <Link to="/blog" className="hover:text-secondary">
-                                Blog
-                            </Link>
-                        </li>
                     </ul>
                 </nav>
                 <ul className="flex gap-4">
