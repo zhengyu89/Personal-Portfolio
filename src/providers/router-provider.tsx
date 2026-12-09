@@ -3,8 +3,8 @@ import { RouterProvider as AriaRouterProvider } from "react-aria-components";
 import { useHref, useLocation, useNavigate } from "react-router";
 
 /**
- * Connects React Aria links (Untitled UI `Button href`, etc.) and plain same-origin `<a>` tags (e.g. the vendored
- * Untitled UI blog cards) to React Router, and handles scroll position on navigation.
+ * Connects React Aria links (Untitled UI `Button href`, etc.) and plain same-origin `<a>` tags (e.g. in-page
+ * `#section` links) to React Router, and handles scroll position on navigation.
  */
 export const RouterProvider = ({ children }: PropsWithChildren) => {
     const navigate = useNavigate();
@@ -30,8 +30,12 @@ function useInternalLinkInterception(navigate: ReturnType<typeof useNavigate>) {
             const url = new URL(anchor.href, window.location.href);
             if (url.origin !== window.location.origin) return;
 
+            // Hrefs include the base path (e.g. "/Personal-Portfolio/" on GitHub Pages); React Router adds it back.
+            const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+            if (url.pathname !== base && !url.pathname.startsWith(`${base}/`)) return;
+
             event.preventDefault();
-            navigate(url.pathname + url.search + url.hash);
+            navigate((url.pathname.slice(base.length) || "/") + url.search + url.hash);
         };
 
         document.addEventListener("click", onClick);

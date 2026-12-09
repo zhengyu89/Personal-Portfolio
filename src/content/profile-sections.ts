@@ -6,7 +6,6 @@ export const profileSections = [
     { id: "experience", label: "Experience" },
     { id: "certs", label: "Certs" },
     { id: "beyond", label: "Beyond" },
-    { id: "blogs", label: "Blogs" },
     { id: "contact", label: "Contact" },
 ] as const;
 

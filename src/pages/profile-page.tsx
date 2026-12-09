@@ -5,7 +5,6 @@ import { Button } from "@/components/base/buttons/button";
 import { GitHub, LinkedIn } from "@/components/foundations/social-icons";
 import { FeaturedIcon } from "@/components/foundations/featured-icon/featured-icon";
 import { BlurFade } from "@/components/magicui/blur-fade";
-import { Simple01Vertical } from "@/components/marketing/blog/base-components/blog-cards";
 import { ContactSection } from "@/components/site/contact-section";
 import { CredentialsSocialProof } from "@/components/site/credentials-social-proof";
 import { ExperienceTimeline } from "@/components/site/experience-timeline";
@@ -20,7 +19,7 @@ import { type ProjectStatus, about, awards, beyond, experience, hero, journey, n
 import { site } from "@/content/site";
 import { skillsSummary } from "@/content/skills";
 import { useDocumentTitle } from "@/hooks/use-document-title";
-import { posts, toArticle } from "@/lib/blog";
+import { assetUrl } from "@/utils/asset-url";
 import { cx } from "@/utils/cx";
 
 const ProfileSection = ({ id, tone = "primary", children }: { id: ProfileSectionId; tone?: "primary" | "secondary"; children: ReactNode }) => (
@@ -259,7 +258,7 @@ export const ProfilePage = () => {
                                         className="group flex h-full items-start gap-4 rounded-2xl border-2 border-brand-500 bg-brand-primary p-6 transition duration-100 ease-linear hover:shadow-md"
                                     >
                                         {cert.image ? (
-                                            <img src={cert.image} alt="" width={72} height={72} className="size-[72px] shrink-0 object-contain" />
+                                            <img src={assetUrl(cert.image)} alt="" width={72} height={72} className="size-[72px] shrink-0 object-contain" />
                                         ) : (
                                             <FeaturedIcon icon={CheckVerified02} color="brand" theme="dark" size="lg" />
                                         )}
@@ -374,26 +373,8 @@ export const ProfilePage = () => {
                     </div>
                 </ProfileSection>
 
-                {/* 07 Blogs */}
-                <ProfileSection id="blogs">
-                    <div className="flex flex-col gap-8 md:flex-row md:items-end md:justify-between">
-                        <SectionHeading
-                            eyebrow={sectionEyebrow("blogs")}
-                            title="Latest writing"
-                            description="What I learn while building and troubleshooting software and infrastructure."
-                        />
-                        <Button size="lg" color="secondary" href="/blog" iconTrailing={ArrowRight} className="shrink-0">
-                            View all posts
-                        </Button>
-                    </div>
-                    <div className="mt-12 grid grid-cols-1 gap-x-8 gap-y-12 md:grid-cols-2 lg:grid-cols-3">
-                        {posts.slice(0, 3).map((post) => (
-                            <Simple01Vertical key={post.slug} article={toArticle(post)} />
-                        ))}
-                    </div>
-                </ProfileSection>
 
-                {/* 08 Contact */}
+                {/* 07 Contact */}
                 <ContactSection id="contact" eyebrow={sectionEyebrow("contact")} />
             </main>
 

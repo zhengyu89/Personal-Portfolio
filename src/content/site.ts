@@ -11,9 +11,6 @@ export const site = {
     graduation: "Graduating 2027",
     email: "tanzhengyutan@gmail.com",
 
-    /** Profile photo, e.g. "/images/ivan.jpg" in /public. Leave empty to show initials. */
-    avatarUrl: "",
-
     /**
      * YouTube link for the quick self-introduction video. Any of these forms work:
      * https://www.youtube.com/watch?v=ID · https://youtu.be/ID · https://www.youtube.com/shorts/ID

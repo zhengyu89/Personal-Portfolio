@@ -1,24 +1,27 @@
 # Personal Portfolio
 
-Static personal portfolio site, hosted on Vercel. React 19 + TypeScript + Vite + Tailwind CSS v4.
+Static personal portfolio site, hosted on GitHub Pages. React 19 + TypeScript + Vite + Tailwind CSS v4.
 
 ## Site structure
 
-- Routes (`src/main.tsx`, React Router, SPA rewrite in `vercel.json`): `/` quick overview ("T view"),
-  `/profile` full profile (own numbered header, sections in `src/content/profile-sections.ts`), `/blog`,
-  `/blog/:slug`.
+- Routes (`src/main.tsx`, React Router): `/` quick overview ("T view") and `/profile` full profile (own numbered
+  header, sections in `src/content/profile-sections.ts`). No blog, no backend.
 - All copy lives in `src/content/` (`site.ts` links/email/video/Credly, `profile.ts`, `skills.ts`,
   `credentials.ts`), sourced from `doc/Ivan_Tan_Portfolio_Master_Content.txt`. Keep claims within that file's
   evidence notes (CKA is an assumed credential; Inistate numbers are "reported"; no invented links).
-- Blog posts are Markdown in `src/content/blog/*.md` with frontmatter (`title`, `summary`, `date`, `category`,
-  `cover`, `tags: [a, b]`); loaded by `src/lib/blog.ts`. Covers live in `public/blog/`.
-- Our own components are in `src/components/site/`. `breadcrumbs.tsx` and `credentials-social-proof.tsx` are
-  stand-ins for Untitled UI PRO components (no PRO license configured).
+- Deploy: `.github/workflows/deploy.yml` builds on push to `main` and publishes `dist/` to GitHub Pages. The site
+  lives under a subpath (`/Personal-Portfolio/`), passed to Vite as `BASE_PATH` (local dev uses `/`). So:
+  React Router gets `basename={import.meta.env.BASE_URL}`; files in `public/` are written `"/badges/x.png"` and
+  rendered through `assetUrl()` (`src/utils/asset-url.ts`); internal links use `Button href`, `Link`, or `useHref`,
+  never a raw `href="/..."`. Pages has no SPA rewrites: a Vite plugin copies `index.html` to `profile/index.html`
+  and `404.html`. Add a copy there for any new top-level route.
+- Our own components are in `src/components/site/`. `credentials-social-proof.tsx` is a stand-in for an
+  Untitled UI PRO component (no PRO license configured).
 - Theme: light only, white base, brand = Nvidia green (scale in `src/styles/theme.css`, 500 = #76B900).
 
 ## UI libraries
 
-- **Untitled UI** (React Aria based) lives in `src/components/base|application|foundations|marketing`.
+- **Untitled UI** (React Aria based) lives in `src/components/base|application|foundations`.
   Add with `npx untitledui@latest add <name> -y`. Conventions: see the `untitled-ui` skill.
 - **Magic UI** (shadcn registry) lives in `src/components/magicui/` (not `components/ui`, which the
   `magic-ui` skill mentions). Add with `npx shadcn@latest add @magicui/<name>`; `components.json` is

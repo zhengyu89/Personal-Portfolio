@@ -1,6 +1,7 @@
 import { Marquee } from "@/components/magicui/marquee";
 import { type Credential, credentialUrl, credentials } from "@/content/credentials";
 import { site } from "@/content/site";
+import { assetUrl } from "@/utils/asset-url";
 import { cx } from "@/utils/cx";
 
 const CredentialBadge = ({ credential }: { credential: Credential }) => (
@@ -13,7 +14,7 @@ const CredentialBadge = ({ credential }: { credential: Credential }) => (
         className="group flex w-28 flex-col items-center gap-3 rounded-xl p-2 outline-focus-ring focus-visible:outline-2 md:w-32"
     >
         {credential.image ? (
-            <img src={credential.image} alt="" className="size-20 object-contain transition duration-100 ease-linear group-hover:scale-105 md:size-24" />
+            <img src={assetUrl(credential.image)} alt="" className="size-20 object-contain transition duration-100 ease-linear group-hover:scale-105 md:size-24" />
         ) : (
             // Placeholder until a badge image is added in content/credentials.ts.
             <span

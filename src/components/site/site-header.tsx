@@ -10,7 +10,6 @@ import { cx } from "@/utils/cx";
 const navItems = [
     { label: "Overview", to: "/", end: true },
     { label: "Profile", to: "/profile" },
-    { label: "Blog", to: "/blog" },
     { label: "Contact", to: "/#contact" },
 ];
 
