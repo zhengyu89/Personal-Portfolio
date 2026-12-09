@@ -61,6 +61,7 @@ export function BlurFade({
         <AnimatePresence>
             <motion.div
                 ref={ref}
+                data-blur-fade=""
                 initial={reducedMotion ? false : "hidden"}
                 animate={isInView ? "visible" : "hidden"}
                 exit="hidden"

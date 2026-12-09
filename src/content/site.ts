@@ -3,6 +3,8 @@
  */
 export const site = {
     name: "Ivan Tan Zheng Yu",
+    /** Other forms of the name people search for; used in the structured data (src/seo.ts). */
+    alternateNames: ["Ivan Tan", "Tan Zheng Yu", "Zheng Yu Tan"],
     shortName: "Ivan Tan",
     initials: "IT",
     headline: "AI Engineer · Kubernetes & AI Infrastructure",
@@ -10,6 +12,15 @@ export const site = {
     availability: "Open to remote roles or relocating to Singapore",
     graduation: "Graduating 2027",
     email: "tanzhengyutan@gmail.com",
+
+    /** The live site's address, with a trailing slash. Canonical URLs and the sitemap use it. */
+    url: "https://zhengyu89.github.io/Personal-Portfolio/",
+
+    /**
+     * Google Search Console "HTML tag" verification: paste only the `content` value of the tag it gives you.
+     * Leave empty when not needed.
+     */
+    googleSiteVerification: "",
 
     /**
      * YouTube link for the quick self-introduction video. Any of these forms work:
@@ -22,7 +33,6 @@ export const site = {
         github: "https://github.com/zhengyu89",
         linkedin: "https://my.linkedin.com/in/zhengyu-tan",
         studypal: "https://utmstudypal.com",
-        // TODO: replace with your public Credly profile URL (e.g. https://www.credly.com/users/<username>).
-        credly: "https://www.credly.com/",
+        credly: "https://www.credly.com/users/zheng-yu-tan.4540be84",
     },
 };

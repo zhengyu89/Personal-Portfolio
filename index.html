@@ -4,18 +4,11 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <title>Ivan Tan Zheng Yu — AI Engineer · Kubernetes & AI Infrastructure</title>
-    <meta
-      name="description"
-      content="Ivan Tan Zheng Yu is a Software Engineering undergraduate at UTM with experience in AI agents, RAG, and backend systems, now focusing on Kubernetes and AI infrastructure. Open to remote roles or relocating to Singapore."
-    />
+    <!-- Title, description, canonical, social cards and JSON-LD come from src/seo.ts (scripts/prerender.js). -->
+    <!--app-head-->
     <meta name="theme-color" content="#ffffff" />
-    <meta property="og:type" content="website" />
-    <meta property="og:title" content="Ivan Tan Zheng Yu — AI Engineer · Kubernetes & AI Infrastructure" />
-    <meta
-      property="og:description"
-      content="A software engineer growing into AI infrastructure, with experience building AI agents and retrieval systems and a current focus on Kubernetes and LLM serving."
-    />
+    <!-- Without JavaScript, show content that would otherwise wait for its fade-in animation. -->
+    <noscript><style>[data-blur-fade] { opacity: 1 !important; filter: none !important; transform: none !important; }</style></noscript>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -24,7 +17,7 @@
     />
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root"><!--app-html--></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

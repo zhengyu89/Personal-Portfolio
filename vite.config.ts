@@ -1,32 +1,25 @@
-import { copyFile, mkdir } from 'node:fs/promises'
 import path from 'node:path'
 import tailwindcss from '@tailwindcss/vite'
 import react from '@vitejs/plugin-react'
-import { type Plugin, defineConfig } from 'vite'
-
-/**
- * GitHub Pages has no SPA rewrites. Copy index.html to profile/index.html so /profile loads directly, and to
- * 404.html so any other unknown path still boots the app (which shows its own "not found" page).
- */
-const githubPagesFallbacks = (): Plugin => ({
-  name: 'github-pages-fallbacks',
-  apply: 'build',
-  async closeBundle() {
-    const dist = path.resolve(import.meta.dirname, 'dist')
-    await mkdir(path.join(dist, 'profile'), { recursive: true })
-    await copyFile(path.join(dist, 'index.html'), path.join(dist, 'profile', 'index.html'))
-    await copyFile(path.join(dist, 'index.html'), path.join(dist, '404.html'))
-  },
-})
+import { defineConfig } from 'vite'
 
 // https://vite.dev/config/
-export default defineConfig({
+// `npm run build` runs two builds: the browser app (into dist/) and, with --ssr, the build-time renderer
+// (into dist-ssr/) that scripts/prerender.js uses to write static HTML for each page.
+export default defineConfig(({ isSsrBuild }) => ({
   // The GitHub Pages workflow sets BASE_PATH (e.g. "/Personal-Portfolio/"); locally the site is served from "/".
   base: process.env.BASE_PATH || '/',
-  plugins: [react(), tailwindcss(), githubPagesFallbacks()],
+  plugins: [react(), tailwindcss()],
   resolve: {
     alias: {
       '@': path.resolve(import.meta.dirname, './src'),
     },
   },
-})
+  build: {
+    copyPublicDir: !isSsrBuild,
+  },
+  ssr: {
+    // Bundle dependencies into the renderer so Node doesn't have to load their ESM/CJS builds itself.
+    noExternal: true,
+  },
+}))

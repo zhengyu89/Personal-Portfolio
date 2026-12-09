@@ -1,29 +1,18 @@
-import { StrictMode, Suspense, lazy } from "react";
-import { createRoot } from "react-dom/client";
-import { BrowserRouter, Route, Routes } from "react-router";
+import { StrictMode } from "react";
+import { createRoot, hydrateRoot } from "react-dom/client";
+import { BrowserRouter } from "react-router";
 import "./index.css";
-import { SiteLayout } from "@/layouts/site-layout";
-import { OverviewPage } from "@/pages/overview-page";
-import { RouterProvider } from "@/providers/router-provider";
+import { App } from "@/app";
 
-// Secondary routes are code-split so the overview page loads fast.
-const ProfilePage = lazy(() => import("@/pages/profile-page").then((m) => ({ default: m.ProfilePage })));
-const NotFoundPage = lazy(() => import("@/pages/not-found-page").then((m) => ({ default: m.NotFoundPage })));
-
-createRoot(document.getElementById("root")!).render(
+const root = document.getElementById("root")!;
+const app = (
     <StrictMode>
         <BrowserRouter basename={import.meta.env.BASE_URL}>
-            <RouterProvider>
-                <Suspense fallback={<div className="min-h-dvh bg-primary" />}>
-                    <Routes>
-                        <Route element={<SiteLayout />}>
-                            <Route index element={<OverviewPage />} />
-                            <Route path="*" element={<NotFoundPage />} />
-                        </Route>
-                        <Route path="profile" element={<ProfilePage />} />
-                    </Routes>
-                </Suspense>
-            </RouterProvider>
+            <App />
         </BrowserRouter>
-    </StrictMode>,
+    </StrictMode>
 );
+
+// Built pages ship pre-rendered HTML (scripts/prerender.js), so attach to it; the dev server sends an empty root.
+if (root.firstElementChild) hydrateRoot(root, app);
+else createRoot(root).render(app);

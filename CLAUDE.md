@@ -8,13 +8,17 @@ Static personal portfolio site, hosted on GitHub Pages. React 19 + TypeScript + 
   header, sections in `src/content/profile-sections.ts`). No blog, no backend.
 - All copy lives in `src/content/` (`site.ts` links/email/video/Credly, `profile.ts`, `skills.ts`,
   `credentials.ts`), sourced from `doc/Ivan_Tan_Portfolio_Master_Content.txt`. Keep claims within that file's
-  evidence notes (CKA is an assumed credential; Inistate numbers are "reported"; no invented links).
+  evidence notes (except the CKA: that file calls it assumed, but it is earned, Nov 2026, verified on Credly; Inistate numbers are "reported"; no invented links).
 - Deploy: `.github/workflows/deploy.yml` builds on push to `main` and publishes `dist/` to GitHub Pages. The site
   lives under a subpath (`/Personal-Portfolio/`), passed to Vite as `BASE_PATH` (local dev uses `/`). So:
   React Router gets `basename={import.meta.env.BASE_URL}`; files in `public/` are written `"/badges/x.png"` and
   rendered through `assetUrl()` (`src/utils/asset-url.ts`); internal links use `Button href`, `Link`, or `useHref`,
-  never a raw `href="/..."`. Pages has no SPA rewrites: a Vite plugin copies `index.html` to `profile/index.html`
-  and `404.html`. Add a copy there for any new top-level route.
+  never a raw `href="/..."`.
+- Pre-rendering (SEO): `npm run build` also builds `src/entry-server.tsx` with `--ssr` and runs
+  `scripts/prerender.js`, which writes static HTML for `index.html`, `profile/index.html` and `404.html` (Pages has
+  no SPA rewrites) plus `sitemap.xml`. `main.tsx` then hydrates that HTML. Routes live in `src/app.tsx`; per-page
+  title, description, canonical, social tags and JSON-LD live in `src/seo.ts` (add a new route there too). Pages
+  must render the same on the server as in the browser: no `window`/`document` during render, only in effects.
 - Our own components are in `src/components/site/`. `credentials-social-proof.tsx` is a stand-in for an
   Untitled UI PRO component (no PRO license configured).
 - Theme: light only, white base, brand = Nvidia green (scale in `src/styles/theme.css`, 500 = #76B900).

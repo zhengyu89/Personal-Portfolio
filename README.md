@@ -37,6 +37,21 @@ The site is served at `https://<user>.github.io/<repo>/`; the workflow passes th
 Reference files in `public/` as `"/badges/x.png"` and render them with `assetUrl()` (`src/utils/asset-url.ts`) so
 they resolve under the subpath.
 
+## SEO
+
+The build pre-renders each page to static HTML, so search engines and AI crawlers see the content without running
+JavaScript. Titles, descriptions, canonical URLs, social tags and the schema.org `Person` data are in
+`src/seo.ts`; the build also writes `sitemap.xml`.
+
+To get indexed by Google:
+
+1. In [Google Search Console](https://search.google.com/search-console), add a **URL prefix** property for
+   `https://zhengyu89.github.io/Personal-Portfolio/`.
+2. Choose the **HTML tag** verification method, paste its `content` value into `googleSiteVerification` in
+   `src/content/site.ts`, push, wait for the deploy, then click **Verify**.
+3. Under **Sitemaps**, submit `sitemap.xml`.
+4. Under **URL Inspection**, inspect the home page and click **Request indexing**. Repeat for `/profile/`.
+
 ## Adding UI components
 
 ```bash

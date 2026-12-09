@@ -54,7 +54,7 @@ export const now = [
     },
     {
         title: "Going deeper on Kubernetes networking",
-        detail: "Hands-on labs with Cilium, Istio, Gateway API, and GitOps after earning the CKA in October 2026.",
+        detail: "Hands-on labs with Cilium, Istio, Gateway API, and GitOps, building on the CKA I earned in November 2026.",
     },
 ];
 
