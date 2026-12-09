@@ -20,7 +20,7 @@ export const site = {
      * Google Search Console "HTML tag" verification: paste only the `content` value of the tag it gives you.
      * Leave empty when not needed.
      */
-    googleSiteVerification: "",
+    googleSiteVerification: "4WmnI65lei6rR8F6WB05kWWEvpXUn-6iff3Dlq8v1I4",
 
     /**
      * YouTube link for the quick self-introduction video. Any of these forms work:
